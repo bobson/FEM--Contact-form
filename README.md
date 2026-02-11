@@ -33,7 +33,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](./Contact-form-mob.png)
+![](./contact-form-mob.png)
 
 ### Links
 
