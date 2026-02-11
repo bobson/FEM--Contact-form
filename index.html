@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+
+    <title>Frontend Mentor | Contact form</title>
+  </head>
+  <body>
+    <div class="app-container">
+      <div id="alert" aria-live="polite" class="visualyhidden">
+        <h3>
+          <img src="./assets/images/icon-success-check.svg" alt="" />
+          <span>Message Sent!</span>
+        </h3>
+        <p>Thnaks for completing the form. We'll be in touch soon</p>
+      </div>
+      <main class="app-wrapper">
+        <h1>Contact Us</h1>
+        <form novalidate>
+          <div class="input-section">
+            <section class="input-row">
+              <label for="firstname"
+                >First Name <span class="required-dot">*</span>
+              </label>
+              <input
+                type="text"
+                name="firstname"
+                id="firstname"
+                required
+                autocomplete="name"
+              />
+              <span
+                class="error-message"
+                id="firstname-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >This field is required</span
+              >
+            </section>
+
+            <section class="input-row">
+              <label for="lastname"
+                >Last Name <span class="required-dot">*</span>
+              </label>
+              <input
+                type="text"
+                name="lastname"
+                id="lastname"
+                required
+                autocomplete="name"
+              />
+              <span
+                class="error-message"
+                id="lastname-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >This field is required</span
+              >
+            </section>
+
+            <section class="input-row">
+              <label for="email"
+                >Email Address <span class="required-dot">*</span>
+              </label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                autocomplete="email"
+              />
+              <span
+                class="error-message"
+                id="email-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >Please enter a valid email address</span
+              >
+            </section>
+
+            <section
+              class="input-row"
+              role="group"
+              aria-labelledby="query_type"
+            >
+              <div id="query_type">
+                Query Type <span class="required-dot">*</span>
+              </div>
+              <div class="radio-row">
+                <input type="radio" name="query" id="general" />
+                <label for="general">General Enquiry</label>
+              </div>
+              <div class="radio-row">
+                <input type="radio" name="query" id="support" />
+                <label for="support">Suport Request</label>
+              </div>
+              <span
+                class="error-message"
+                id="query-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >Please select a query type</span
+              >
+            </section>
+
+            <section class="input-row message">
+              <label for="message"
+                >Message <span class="required-dot">*</span></label
+              >
+              <textarea type="text" id="message" required rows="9"></textarea>
+
+              <span
+                class="error-message"
+                id="message-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >This field is required</span
+              >
+            </section>
+
+            <section class="input-row confirm">
+              <input type="checkbox" id="confirm" required />
+              <label for="confirm">
+                I consent to being contacted by the team
+                <span class="required-dot">*</span></label
+              >
+              <span
+                class="error-message"
+                id="confirm-error"
+                aria-live="polite"
+                aria-hidden="true"
+                >To submit this form, please consent to being contacted</span
+              >
+            </section>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>
